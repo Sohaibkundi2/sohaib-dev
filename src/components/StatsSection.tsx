@@ -2,7 +2,6 @@ import { useState, useEffect, useRef } from 'react'
 import './StatsSection.css'
 import { getStats } from '../services/github'
 import { ProcessedStats } from '../types'
-import { trackSectionVisit } from '../services/achievementService'
 
 // Animated counter hook
 function useCountUp(end: number, duration: number = 2000, shouldStart: boolean = false) {
@@ -74,19 +73,10 @@ function StatsSection() {
   }, [loading, stats, isVisible])
 
   useEffect(() => {
-    let hasTracked = false
-
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          if (!isVisible) {
-            setIsVisible(true)
-          }
-          // Track stats section visit for achievement (only once)
-          if (!hasTracked) {
-            trackSectionVisit('stats')
-            hasTracked = true
-          }
+        if (entry.isIntersecting && !isVisible) {
+          setIsVisible(true)
         }
       },
       { threshold: 0.1 }

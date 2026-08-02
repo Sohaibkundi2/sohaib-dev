@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react'
 import './SocialSection.css'
 import { portfolioConfig } from '../config/portfolio.config'
 import { fetchUserProfile } from '../services/github'
-import { unlockAchievement, trackSectionVisit } from '../services/achievementService'
 import { useLanguage } from '../contexts/LanguageContext'
 
 function SocialSection() {
@@ -27,40 +26,6 @@ function SocialSection() {
 
     loadFollowers()
   }, [])
-
-  // Track section visit with Intersection Observer
-  useEffect(() => {
-    let hasTracked = false
-    const contactSection = document.getElementById('contact')
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting && !hasTracked) {
-            trackSectionVisit('contact')
-            hasTracked = true
-          }
-        })
-      },
-      { threshold: 0.3 }
-    )
-
-    if (contactSection) observer.observe(contactSection)
-
-    return () => {
-      if (contactSection) observer.unobserve(contactSection)
-    }
-  }, [])
-
-  const handleSocialClick = (linkName: string) => {
-    if (linkName === 'GitHub') {
-      unlockAchievement('star-gazer')
-    } else if (linkName === 'LinkedIn') {
-      unlockAchievement('socially-active')
-    } else if (linkName === 'Email') {
-      unlockAchievement('contact-initiator')
-    }
-  }
 
   const socialLinks = [
     {
@@ -107,7 +72,6 @@ function SocialSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 title={link.name}
-                onClick={() => handleSocialClick(link.name)}
               >
                 {link.icon === 'github' && (
                   <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor">
@@ -150,9 +114,51 @@ function SocialSection() {
 
       {portfolioConfig.showTestimonials && (
         <section className="card testimonials-card">
-          <div className="card-header">Testimonials</div>
+          <div className="card-header">Recommendations</div>
+
           <div className="testimonials-list">
-            <p className="info-text">Testimonials will be displayed here when added to the config.</p>
+            {portfolioConfig.testimonials.map((testimonial) => (
+              <div className="testimonial" key={testimonial.id}>
+                <div className="testimonial-header">
+                  <img
+                    src={testimonial.image}
+                    alt={testimonial.name}
+                    className="testimonial-avatar"
+                  />
+
+                  <div className="testimonial-info">
+                    <div className="testimonial-name">
+                      {testimonial.name}
+                    </div>
+
+                    <div className="testimonial-role">
+                      {testimonial.role}
+                    </div>
+
+                    <div className="testimonial-company">
+                      {testimonial.company}
+                    </div>
+                  </div>
+                </div>
+
+                <div className="testimonial-rating">
+                  ★★★★★
+                </div>
+
+                <p className="testimonial-comment">
+                  "{testimonial.content}"
+                </p>
+
+                <a
+                  href={testimonial.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="testimonial-link"
+                >
+                  View Recommendation ↗
+                </a>
+              </div>
+            ))}
           </div>
         </section>
       )}

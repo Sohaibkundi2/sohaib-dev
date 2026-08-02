@@ -1,7 +1,7 @@
 {
-  "name": "steam-profile-portfolio",
+  "name": "sohaib-khan-portfolio",
   "version": "1.0.0",
-  "description": "A steam-inspired portfolio - stunning interactive portfolio website with Steam profile design, built with React, TypeScript, and Vite. Creative gaming-inspired developer portfolio showcasing projects and achievements.",
+  "description": "Personal portfolio of Muhammad Sohaib Khan - an interactive developer portfolio built with React, TypeScript, and Vite, showcasing full-stack projects, GitHub activity, and technical skills.",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
@@ -12,23 +12,19 @@
     "test:coverage": "vitest --coverage"
   },
   "keywords": [
-    "steam-inspired-portfolio",
-    "steam-portfolio",
-    "steam-design",
-    "interactive-portfolio",
-    "gaming-inspired-portfolio",
     "portfolio",
-    "steam",
+    "developer-portfolio",
     "react",
     "typescript",
     "vite",
-    "github-api"
+    "github-api",
+    "full-stack"
   ],
-  "author": "Victor Zyon Tiangson <tiangsonzyon@gmail.com>",
+  "author": "Muhammad Sohaib Khan <sohaibkundi2@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zyonify/steam-profile-portfolio.git"
+    "url": "https://github.com/Sohaibkundi2/sohaib-khan-portfolio.git"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.4",

@@ -1,33 +1,9 @@
-import { useEffect } from 'react'
 import './Showcases.css'
 import { portfolioConfig } from '../config/portfolio.config'
-import { trackAchievementHover, trackSectionVisit } from '../services/achievementService'
 import { useLanguage } from '../contexts/LanguageContext'
 
 function AchievementsShowcase() {
   const { t } = useLanguage()
-
-  // Track section visits with Intersection Observer
-  useEffect(() => {
-    const achievementsSection = document.querySelector('.achievements-showcase')
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting && entry.target.classList.contains('achievements-showcase')) {
-            trackSectionVisit('achievements')
-          }
-        })
-      },
-      { threshold: 0.1 }
-    )
-
-    if (achievementsSection) observer.observe(achievementsSection)
-
-    return () => {
-      if (achievementsSection) observer.unobserve(achievementsSection)
-    }
-  }, [])
 
   return (
     <section className="showcase-card card achievements-showcase">
@@ -38,7 +14,6 @@ function AchievementsShowcase() {
             key={achievement.id}
             className={`achievement ${achievement.unlocked ? 'unlocked' : 'locked'} ${achievement.rarity || 'common'}`}
             data-rarity={achievement.rarity || 'common'}
-            onMouseEnter={() => trackAchievementHover(achievement.id.toString())}
           >
             <div className="achievement-icon">
               {achievement.logo ? (

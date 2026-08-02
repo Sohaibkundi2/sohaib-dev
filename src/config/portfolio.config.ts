@@ -10,189 +10,295 @@ import { PortfolioConfig } from '../types'
 export const portfolioConfig: PortfolioConfig = {
   // Personal Information
   personal: {
-    name: 'Victor Zyon Tiangson',
-    title: '.NET Developer | Development Team Lead | Web Developer | Scrum Master',
-    location: 'Quezon City, Philippines',
-    bio: 'Full-stack developer specializing in .NET and React, passionate about building interactive web experiences with modern technologies. Team lead with 8+ years of experience delivering enterprise solutions.',
-    email: 'tiangsonzyon@gmail.com',
-    phone: '(+63) 968-306-8973',
-    birthday: '1996-01-05', // January 5, 1996
+    name: 'Muhammad Sohaib Khan',
+    title: 'Full Stack Developer | MERN | Next.js | React Native | .NET',
+    location: 'Islamabad, Pakistan',
+    bio: 'Full Stack Developer specializing in MERN Stack, Next.js, React Native, and .NET. Passionate about building scalable web and mobile applications with modern technologies. Currently pursuing a BS in Computer Science with a strong focus on backend engineering, system architecture, and AI-powered applications.',
+    email: "sohaibkundi2@gmail.com",
+    phone: "03350532352",
+    birthday: "1-1-2006",
     banner: '/profile-background.jpg',
-    resumeUrl: '/resume.pdf', // Add your resume PDF to the public folder
+    resumeUrl: '/resume.pdf',
     avatar: '/profile-avatar.gif',
   },
 
   // Social Media Links
   social: {
-    github: 'zyonify',
-    linkedin: 'https://www.linkedin.com/in/zyontiangson/',
-    twitter: undefined,
-    website: undefined,
+    github: 'Sohaibkundi2',
+    linkedin: "https://www.linkedin.com/in/sohaibkundi2",
+    twitter: "https://twitter.com/sohaibkundi2",
+    website: 'https://sohaibkhan.me',
   },
 
   // Current Work Status
   workStatus: {
-    status: 'away', // 'available' | 'employed' | 'away' | 'busy'
-    message: 'Not Looking for Work',
+    status: 'available',
+    message: 'Open to Internship & Freelance Opportunities',
   },
 
-  // Featured Projects (will be enhanced with GitHub API data)
+  // Featured Projects
   featuredProjects: [
     {
-      repo: 'birthday-surprise',
-      demoUrl: 'https://birthday-surprise-v1.vercel.app/',
+      repo: 'foorikhoon',
+      demoUrl: "",
       featured: true,
     },
     {
-      repo: 'key-rush',
-      demoUrl: 'https://key-rush-eight.vercel.app/',
+      repo: 'HealthcareCRM',
+      demoUrl: "",
+      featured: true,
+    },
+    {
+      repo: 'vidTwit',
+      demoUrl: "https://my-tube-red.vercel.app/",
+      featured: true,
+    },
+    {
+      repo: 'sohaib-mern-10pshine',
+      demoUrl: "",
       featured: true,
     },
   ],
 
   // Achievements & Awards
-  achievements: [
-    {
-      id: 1,
-      title: 'Professional Scrum Master™ I',
-      description: 'Issued by Scrum.org',
-      icon: '🏆',
-      logo: '/psm1-logo.png',
-      year: 2023,
-      unlocked: true,
-      rarity: 'epic',
-    },
-    {
-      id: 2,
-      title: 'Professional Scrum Facilitation Skills™',
-      description: 'Issued by Scrum.org',
-      icon: '⭐',
-      logo: '/psf-logo.png',
-      year: 2024,
-      unlocked: true,
-      rarity: 'epic',
-    },
-    {
-      id: 3,
-      title: 'Outstanding Thesis Award',
-      description: 'First Place - System Analysis & Design',
-      icon: '🎓',
-      year: 2017,
-      unlocked: true,
-      rarity: 'legendary',
-    },
-    {
-      id: 4,
-      title: '8+ Years of Experience',
-      description: 'Full-Stack Development',
-      icon: '💻',
-      year: 2017,
-      unlocked: true,
-      rarity: 'rare',
-    },
-    {
-      id: 5,
-      title: 'Team Leadership',
-      description: 'Development Team Lead - Technical',
-      icon: '👥',
-      year: 2025,
-      unlocked: true,
-      rarity: 'rare',
-    },
-    {
-      id: 6,
-      title: 'Civil Service Professional',
-      description: 'Government Certified Professional',
-      icon: '📜',
-      year: 2017,
-      unlocked: true,
-      rarity: 'common',
-    },
-  ],
+achievements: [
+  {
+    id: 1,
+    title: 'Academic Excellence',
+    description: 'Maintained a perfect 4.0/4.0 CGPA in BS Computer Science',
+    icon: '🎓',
+    year: 2026,
+    unlocked: true,
+    rarity: 'legendary',
+  },
+  {
+    id: 2,
+    title: '2nd Position Award',
+    description: 'Awarded 2nd Position in recognition of outstanding academic performance',
+    icon: '🥈',
+    year: 2026,
+    unlocked: true,
+    rarity: 'epic',
+  },
+  {
+    id: 3,
+    title: "Prime Minister's Youth Laptop Scheme",
+    description: 'Received a merit-based laptop under the PM Youth Laptop Scheme in recognition of academic performance and eligibility',
+    icon: '💻',
+    year: 2026,
+    unlocked: true,
+    rarity: 'epic',
+  },
+  {
+    id: 4,
+    title: 'GitHub Foundations',
+    description: 'Earned the GitHub Foundations Certification',
+    icon: '🐙',
+    year: 2026,
+    unlocked: true,
+    rarity: 'rare',
+  },
+  {
+    id: 5,
+    title: 'ForiKhoon',
+    description: 'Designed and developed an AI-powered Emergency Blood Donation Platform as a Final Year Project',
+    icon: '🩸',
+    year: 2026,
+    unlocked: true,
+    rarity: 'legendary',
+  },
+  {
+    id: 6,
+    title: 'Full Stack Developer',
+    description: 'Building modern web and mobile applications with MERN, Next.js, React Native, and .NET',
+    icon: '🚀',
+    year: 2026,
+    unlocked: true,
+    rarity: 'epic',
+  },
+],
 
   // Personal Hobbies & Interests
-  hobbies: [
-    {
-      id: 1,
-      title: 'Running',
-      description: 'Passionate about long-distance running and pushing physical limits',
-      icon: '🏃',
-    },
-    {
-      id: 2,
-      title: 'Perfume Collecting',
-      description: 'Curating a diverse collection of unique fragrances',
-      icon: '🌸',
-    },
-    {
-      id: 3,
-      title: 'Casual Gamer',
-      description: 'Currently playing Hollow Knight: Silksong -- Digimon Story: Time Stranger is next on my backlog',
-      icon: '🎮',
-      status: 'Currently Active',
-    },
-    {
-      id: 4,
-      title: 'Creative Maker',
-      description: 'Creating stuff on a whim - always experimenting with new ideas',
-      icon: '✨',
-    },
-    {
-      id: 5,
-      title: 'Melbourne Zoo Explorer',
-      description: 'Love travelling to Melbourne, Australia and exploring the amazing zoos',
-      icon: '🦘',
-    },
-    {
-      id: 6,
-      title: 'Whiskey Sour Enthusiast',
-      description: 'Appreciating the perfect balance of bourbon, lemon, and sugar',
-      icon: '🥃',
-    },
-    {
-      id: 7,
-      title: 'Ointment Collector',
-      description: 'Katinko, White Flower, and Poi Sian enthusiast',
-      icon: '💊',
-    },
-    {
-      id: 8,
-      title: 'Adobo Lover',
-      description: 'Love all things adobo -- all variants welcome',
-      icon: '🍲',
-    },
-  ],
+// Personal Hobbies & Interests
+hobbies: [
+  {
+    id: 1,
+    title: 'Coding',
+    description: 'Building full-stack web and mobile applications, experimenting with new technologies, and solving real-world problems.',
+    icon: '💻',
+    status: 'Daily'
+  },
+  {
+    id: 2,
+    title: 'Chai & Coding',
+    description: 'Nothing beats a productive coding session with a hot cup of chai.',
+    icon: '☕',
+  },
+  {
+    id: 3,
+    title: 'Open Source',
+    description: 'Contributing to projects, exploring GitHub repositories, and learning from the developer community.',
+    icon: '🌍',
+  },
+  {
+    id: 4,
+    title: 'UI/UX Design',
+    description: 'Designing clean, modern interfaces and creating smooth user experiences.',
+    icon: '🎨',
+  },
+  {
+    id: 5,
+    title: 'Problem Solving',
+    description: 'Enjoy solving DSA challenges, debugging complex issues, and optimizing applications.',
+    icon: '🧩',
+  },
+  {
+    id: 6,
+    title: 'Learning New Tech',
+    description: 'Exploring new frameworks, cloud technologies, AI, and software architecture.',
+    icon: '🚀',
+    status: 'Always Learning'
+  },
+  {
+    id: 7,
+    title: 'Tech Content',
+    description: 'Watching conference talks, tutorials, and reading articles about software engineering.',
+    icon: '📺',
+  },
+  {
+  id: 8,
+  title: 'Night Coding',
+  description: 'Most productive after sunset, turning late-night ideas into clean code and finished projects.',
+  icon: '🌙',
+  status: 'Late Night Sessions',
+}
+],
 
-  // Technical Skills (from resume)
+  // Technical Skills
   technicalSkills: {
     'Languages & Frameworks': [
-      'C#', '.NET Framework / .NET 8', 'ASP.NET MVC', 'Web Forms', 'Entity Framework',
-      'LINQ', 'ADO.NET', 'Python', 'JavaScript (ES6+)', 'TypeScript'
+      'JavaScript (ES6+)',
+      'TypeScript',
+      'C#',
+      'Python',
+      'Node.js',
+      'Express.js',
+      'React',
+      'Next.js',
+      'React Native',
+      'Expo',
+      'ASP.NET Core MVC',
+      '.NET',
+      'Entity Framework Core',
+      'Flask',
     ],
+
     'Front-end & UI': [
-      'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap 5', 'React', 'Blazor',
-      'Three.js', 'React Three Fiber', 'Framer Motion'
+      'HTML5',
+      'CSS3',
+      'Tailwind CSS',
+      'Bootstrap',
+      'Framer Motion',
+      'Leaflet.js',
+      'React Leaflet',
+      'Vite',
+      'Zustand',
+      'TanStack Query',
+      'TanStack Router',
+      'Redux Toolkit',
     ],
-    'Database': [
-      'MS SQL Server', 'Supabase', 'Firebase'
+
+    Database: [
+      'MongoDB',
+      'PostgreSQL',
+      'SQL Server',
+      'Prisma ORM',
+      'Mongoose',
     ],
+
+    'Authentication & Security': [
+      'JWT',
+      'bcryptjs',
+      'Role-Based Access Control (RBAC)',
+      'Expo SecureStore',
+    ],
+
+    'Cloud & Deployment': [
+      'Vercel',
+      'Render',
+      'Railway',
+      'Neon PostgreSQL',
+      'Docker',
+      'Docker Compose',
+    ],
+
     'Tools & Platforms': [
-      'Visual Studio', 'VS Code', 'Git', 'Azure DevOps',
-      'SQL Server Management Studio', 'IIS', 'Vercel', 'Vite', 'DocFX', 'Selenium'
+      'Git',
+      'GitHub',
+      'VS Code',
+      'Visual Studio',
+      'Postman',
+      'Cloudinary',
+      'Axios',
+      'node-cron',
+      'Day.js',
     ],
-    'Practices': [
-      'Agile Scrum', 'CI/CD', 'Code Reviews', 'Software Documentation'
-    ]
+
+    'Mobile Development': [
+      'React Native',
+      'Expo Router',
+      'Expo Push Notifications',
+      'AsyncStorage',
+      'NetInfo',
+      'Offline-First Architecture',
+    ],
+
+    'Software Architecture': [
+      'REST APIs',
+      'MVC Architecture',
+      'Client-Server Architecture',
+      'Microservices',
+      'AI Integration',
+      'Geolocation Systems',
+      'Background Jobs',
+      'Responsive Design',
+    ],
+
+    Practices: [
+      'Git Workflow',
+      'Agile Development',
+      'Clean Code',
+      'CRUD Operations',
+      'API Design',
+      'Authentication & Authorization',
+      'Database Design',
+      'Performance Optimization',
+    ],
   },
 
   // Display Settings
-  showTestimonials: false, // Set to true if you add testimonials later
-  showAllRepos: false, // Set to true to display all GitHub repositories
+  testimonials: [
+    {
+      id: 1,
+      name: 'Junaid Khan',
+      role: 'Senior Software Engineer & Project Manager',
+      company: 'JSDigitalSol',
+      image: '/junaid.png',
+      linkedin: 'https://www.linkedin.com/in/sohaibkundi2/',
+      content:
+        'Sohaib consistently demonstrated excellent performance in Programming, Database Systems, and Web Technologies. His technical skills, creativity, and commitment made a strong impression on me. I believe he would be a valuable addition to any software engineering team.',
+    },
+  ],
+
+  showTestimonials: true,
+
+
+  showAllRepos: true,
 }
 
 // Helper function to calculate years of experience
 export const getYearsOfExperience = (): number => {
-  const startYear = 2017
+  const startYear = 2023
   const currentYear = new Date().getFullYear()
   return currentYear - startYear
 }
@@ -222,7 +328,7 @@ export const getWorkStatusConfig = (status: string) => {
     },
   }
 
-  return statusConfig[status as keyof typeof statusConfig] || statusConfig.away
+  return statusConfig[status as keyof typeof statusConfig] || statusConfig.available
 }
 
 // Helper function to calculate age
@@ -235,8 +341,10 @@ export const getAge = (): number => {
   let age = today.getFullYear() - birthday.getFullYear()
   const monthDiff = today.getMonth() - birthday.getMonth()
 
-  // Adjust if birthday hasn't occurred yet this year
-  if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthday.getDate())) {
+  if (
+    monthDiff < 0 ||
+    (monthDiff === 0 && today.getDate() < birthday.getDate())
+  ) {
     age--
   }
 

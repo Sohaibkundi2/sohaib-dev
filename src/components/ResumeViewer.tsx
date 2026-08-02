@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import './ResumeViewer.css'
 import { portfolioConfig } from '../config/portfolio.config'
-import { unlockAchievement } from '../services/achievementService'
 
 function ResumeViewer() {
   const [isExpanded, setIsExpanded] = useState(false)
@@ -12,9 +11,6 @@ function ResumeViewer() {
   }
 
   const handleExpandToggle = () => {
-    if (!isExpanded) {
-      unlockAchievement('detail-oriented')
-    }
     setIsExpanded(!isExpanded)
   }
 
@@ -26,7 +22,7 @@ function ResumeViewer() {
           <div className="resume-actions">
             <a
               href={resumeUrl}
-              download="Victor_Zyon_Tiangson_Resume.pdf"
+              download="Sohaib_Khan_Resume.pdf"
               className="resume-btn download-btn"
               title="Download Resume"
             >

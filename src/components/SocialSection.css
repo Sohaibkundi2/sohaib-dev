@@ -184,3 +184,47 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+
+/* Testimonials */
+.testimonial-company {
+  font-size: 11px;
+  color: var(--text-secondary);
+  opacity: .8;
+}
+
+.testimonial-rating {
+  color: #ffd54a;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.testimonial-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent-blue);
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.testimonial-link:hover {
+  color: var(--accent-blue-hover);
+}
+
+.testimonial-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 4px;
+  object-fit: cover;
+  border: 2px solid var(--accent-blue);
+}
+
+.testimonial {
+  transition: .25s ease;
+}
+
+.testimonial:hover {
+  transform: translateY(-2px);
+}

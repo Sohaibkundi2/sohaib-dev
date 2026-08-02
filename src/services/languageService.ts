@@ -2,11 +2,9 @@
 
 export type Language =
   | 'english'
-  | 'sarcasm'
+  | 'urdu'
   | 'binary'
   | 'emoji'
-  | 'lorem'
-  | 'youngStunnah'
 
 const LANGUAGE_KEY = 'portfolio_language'
 const listeners: Array<(language: Language) => void> = []
