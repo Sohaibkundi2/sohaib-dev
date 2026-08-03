@@ -9,19 +9,15 @@ export default function GitHubReplay() {
   const [stats, setStats] = useState<GitHubReplayStats | null>(null)
   const [loading, setLoading] = useState(true)
   const [currentSlide, setCurrentSlide] = useState(0)
-  const [selectedYear, setSelectedYear] = useState(new Date().getFullYear())
   const [isAnimating, setIsAnimating] = useState(false)
-
-  const currentYear = new Date().getFullYear()
-  const availableYears = [currentYear, currentYear - 1, currentYear - 2]
 
   useEffect(() => {
     loadStats()
-  }, [selectedYear])
+  }, [])
 
   const loadStats = async () => {
     setLoading(true)
-    const data = await getReplayStats(undefined, selectedYear)
+    const data = await getReplayStats()
     setStats(data)
     setLoading(false)
   }
@@ -53,13 +49,6 @@ export default function GitHubReplay() {
         <div className="card-header">
           <div className="replay-header-content">
             <span>{t.replayTitle}</span>
-            <div className="year-selector">
-              <select value={selectedYear} onChange={(e) => setSelectedYear(Number(e.target.value))}>
-                {availableYears.map(year => (
-                  <option key={year} value={year}>{year}</option>
-                ))}
-              </select>
-            </div>
           </div>
         </div>
         <div className="replay-loading">
@@ -86,7 +75,7 @@ export default function GitHubReplay() {
       case 0:
         return (
           <div className="slide slide-overview">
-            <div className="slide-emoji">🎮</div>
+            <div className="slide-emoji">📈</div>
             <h3>{t.replayOverviewTitle}</h3>
             <div className="stats-grid">
               <div className="stat-card">
@@ -290,7 +279,7 @@ export default function GitHubReplay() {
               </div>
             </div>
             <div className="replay-footer">
-              <p>{t.replayGrowthFooter.replace('{year}', String(stats.year))}</p>
+              <p>{t.replayGrowthFooter}</p>
             </div>
           </div>
         )
@@ -304,13 +293,6 @@ export default function GitHubReplay() {
       <div className="card-header">
         <div className="replay-header-content">
           <span>{t.replayTitle}</span>
-          <div className="year-selector">
-            <select value={selectedYear} onChange={(e) => setSelectedYear(Number(e.target.value))}>
-              {availableYears.map(year => (
-                <option key={year} value={year}>{year}</option>
-              ))}
-            </select>
-          </div>
         </div>
       </div>
 

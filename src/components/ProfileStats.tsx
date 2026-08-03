@@ -44,7 +44,6 @@ function ProfileStats() {
     <div className="profile-stats-card card">
       <div className="card-header">{t.developerLevel}</div>
 
-      {/* Static Level Badge */}
       <div className="level-section">
         <div className="level-display">
           <div className="level-circle">
@@ -54,11 +53,22 @@ function ProfileStats() {
                 cy="60"
                 r="54"
                 fill="none"
-                stroke="var(--accent-color, #4A90E2)"
+                stroke="var(--border-color)"
                 strokeWidth="8"
               />
+              <circle
+                cx="60"
+                cy="60"
+                r="54"
+                fill="none"
+                stroke="var(--accent-blue)"
+                strokeWidth="8"
+                strokeLinecap="round"
+                transform="rotate(-90 60 60)"
+              />
             </svg>
-            <div className="level-number">42</div>
+            <div className="level-number">{yearsOfExperience}+</div>
+            <div className="level-number-label">years</div>
           </div>
           <div className="level-info">
             <h3 className="level-title">Software Engineer</h3>
@@ -71,7 +81,6 @@ function ProfileStats() {
         </div>
       </div>
 
-      {/* Stats Grid */}
       <div className="profile-stats-badges">
         <div className="stat-badge">
           <span className="stat-badge-label">{t.repositories}</span>
@@ -95,10 +104,6 @@ function ProfileStats() {
           </span>
         </div>
       </div>
-
-      <p className="level-subtitle" style={{ textAlign: 'center', marginTop: '0.5rem' }}>
-        {yearsOfExperience}+ {t.yearsOfExperience}
-      </p>
     </div>
   )
 }

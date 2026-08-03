@@ -138,10 +138,10 @@ export const translations: Record<Language, Translations> = {
     footerCopyright: '© 2026 Muhammad Sohaib Khan. All rights reserved.',
     footerMadeWith: 'Built with React & TypeScript',
 
-    replayTitle: 'GitHub Replay',
-    replayLoading: 'Loading your replay...',
-    replayError: 'Unable to load replay stats',
-    replayOverviewTitle: 'Your Year in Code',
+    replayTitle: 'Recent Activity Snapshot',
+    replayLoading: 'Loading your activity...',
+    replayError: 'Unable to load activity stats',
+    replayOverviewTitle: 'Recent Activity Overview',
     replayOverviewCommits: 'Total Commits',
     replayOverviewMostActiveMonth: 'Most Active Month',
     replayOverviewLongestStreak: 'Longest Streak',
@@ -167,7 +167,7 @@ export const translations: Record<Language, Translations> = {
     replayGrowthFollowers: 'Followers',
     replayGrowthTotalRepos: 'Total Repositories',
     replayGrowthContributionGraph: 'Contribution Heatmap',
-    replayGrowthFooter: 'That was your {year} in code!'
+    replayGrowthFooter: 'That\'s your GitHub activity at a glance!'
   },
 
   urdu: {
@@ -218,10 +218,10 @@ export const translations: Record<Language, Translations> = {
     footerCopyright: '© 2026 محمد سہیل خان۔ جملہ حقوق محفوظ ہیں۔',
     footerMadeWith: 'React اور TypeScript کے ساتھ تیار کیا گیا',
 
-    replayTitle: 'گٹ ہب ری پلے',
-    replayLoading: 'آپ کا ری پلے لوڈ ہو رہا ہے...',
-    replayError: 'ری پلے اعداد و شمار لوڈ نہیں ہو سکے',
-    replayOverviewTitle: 'کوڈ میں آپ کا سال',
+    replayTitle: 'حالیہ سرگرمی کا خلاصہ',
+    replayLoading: 'آپ کی سرگرمی لوڈ ہو رہی ہے...',
+    replayError: 'سرگرمی کے اعداد و شمار لوڈ نہیں ہو سکے',
+    replayOverviewTitle: 'حالیہ سرگرمی کا جائزہ',
     replayOverviewCommits: 'کل کمٹس',
     replayOverviewMostActiveMonth: 'سب سے زیادہ فعال مہینہ',
     replayOverviewLongestStreak: 'طویل ترین سلسلہ',
@@ -247,7 +247,7 @@ export const translations: Record<Language, Translations> = {
     replayGrowthFollowers: 'فالوورز',
     replayGrowthTotalRepos: 'کل ریپوزیٹریز',
     replayGrowthContributionGraph: 'شراکت کا ہیٹ میپ',
-    replayGrowthFooter: 'یہ تھا آپ کا {year} کوڈ میں!'
+    replayGrowthFooter: 'یہ ہے آپ کی گٹ ہب سرگرمی ایک نظر میں!'
   },
 
   emoji: {

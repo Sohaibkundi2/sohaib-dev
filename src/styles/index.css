@@ -16,6 +16,10 @@
   --border-color: #2a475e;
   --success: #5c7e10;
   --highlight: #67c1f5;
+
+  --font-sans: "Motiva Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-display: "Bricolage Grotesque", var(--font-sans);
 }
 
 body.CosmicTheme {
@@ -32,11 +36,16 @@ body.CosmicTheme {
 }
 
 body {
-  font-family: "Motiva Sans", sans-serif;
+  font-family: var(--font-display);
   background: #000;
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
 }
 
 #root {
