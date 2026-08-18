@@ -10,7 +10,7 @@ import { PortfolioConfig } from '../types'
 export const portfolioConfig: PortfolioConfig = {
   // Personal Information
   personal: {
-    name: 'Muhammad Sohaib Khan',
+    name: 'Sohaib Khan',
     title: 'Full Stack Developer | MERN | Next.js | React Native | .NET',
     location: 'Islamabad, Pakistan',
     bio: 'Full Stack Developer specializing in MERN Stack, Next.js, React Native, and .NET. Passionate about building scalable web and mobile applications with modern technologies. Currently pursuing a BS in Computer Science with a strong focus on backend engineering, system architecture, and AI-powered applications.',
@@ -27,7 +27,7 @@ export const portfolioConfig: PortfolioConfig = {
     github: 'Sohaibkundi2',
     linkedin: "https://www.linkedin.com/in/sohaibkundi2",
     twitter: "https://twitter.com/sohaibkundi2",
-    website: 'https://sohaibkhan.me',
+    website: 'https://mr-sohaib.vercel.app/',
   },
 
   // Current Work Status
