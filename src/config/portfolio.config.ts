@@ -40,7 +40,7 @@ export const portfolioConfig: PortfolioConfig = {
   featuredProjects: [
     {
       repo: 'foorikhoon',
-      demoUrl: "",
+      demoUrl: "http://98.82.70.84:3000",
       featured: true,
     },
     {
